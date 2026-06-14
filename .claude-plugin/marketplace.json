@@ -1,0 +1,14 @@
+{
+  "name": "claude-telegram-voice",
+  "version": "1.0.0",
+  "owner": {
+    "name": "emeasee"
+  },
+  "plugins": [
+    {
+      "name": "telegram-voice",
+      "source": "./",
+      "description": "Telegram channel for Claude Code with automatic voice message transcription via Groq Speech-to-Text."
+    }
+  ]
+}

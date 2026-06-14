@@ -1,0 +1,7 @@
+{
+  "name": "telegram-voice",
+  "description": "Telegram channel for Claude Code with automatic voice message transcription via Groq Speech-to-Text (whisper-large-v3). Supports 99+ languages.",
+  "author": {
+    "name": "emeasee"
+  }
+}
