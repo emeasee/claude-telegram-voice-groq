@@ -43,7 +43,7 @@ Message [@BotFather](https://t.me/BotFather): `/newbot`, give it a name and user
 ### 4. Start a session with the channel
 
 ```bash
-claude --channels plugin:telegram-voice@claude-telegram-voice
+claude --dangerously-load-development-channels plugin:telegram-voice@claude-telegram-voice
 ```
 
 ### 5. Pair your Telegram account
