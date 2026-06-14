@@ -73,7 +73,9 @@ async function transcribeAudio(filePath: string): Promise<string> {
   }
 
   const fileData = readFileSync(filePath)
-  const fileName = filePath.split('/').pop() ?? 'audio.ogg'
+  // Telegram voice notes download as .oga, which Groq STT rejects (400). It is
+  // Ogg/Opus — send it with the .ogg extension Groq accepts.
+  const fileName = (filePath.split('/').pop() ?? 'audio.ogg').replace(/\.oga$/i, '.ogg')
 
   const boundary = '----GroqBoundary' + Date.now()
   const parts: Buffer[] = []
